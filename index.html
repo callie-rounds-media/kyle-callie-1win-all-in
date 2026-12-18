@@ -118,7 +118,7 @@
 
   /* 05 crew, dealt as cards */
   #crew{background:radial-gradient(80% 60% at 50% 100%,#123a8f 0%,var(--felt) 40%,var(--ink) 100%)}
-  .hand{display:grid;grid-template-columns:repeat(9,1fr);gap:12px;margin-top:56px;perspective:1400px}
+  .hand{display:grid;grid-template-columns:repeat(5,1fr);max-width:1100px;margin-left:auto;margin-right:auto;gap:12px;margin-top:56px;perspective:1400px}
   .card{aspect-ratio:5/7;opacity:0;transform:translate(70vw,-60vh) rotate(38deg);transition:transform 1s cubic-bezier(.2,.85,.25,1),opacity .25s;transition-delay:calc(var(--i)*.13s)}
   .in .card{opacity:1;transform:rotate(var(--tilt,0deg))}
   .flip{position:relative;width:100%;height:100%;transform-style:preserve-3d;transform:rotateY(180deg);transition:transform .9s cubic-bezier(.3,.8,.3,1);transition-delay:calc(var(--i)*.13s + .85s)}
@@ -181,7 +181,7 @@
   }
   @media (max-width:1000px){
     #table .cols,#brand .cols{grid-template-columns:1fr;gap:34px}
-    .hand{grid-template-columns:repeat(3,1fr);gap:14px}
+    .hand{grid-template-columns:repeat(5,1fr);gap:10px}
     .gets{grid-template-columns:repeat(2,1fr)}
     .gets div:last-child{grid-column:1/-1}
     .face b{font-size:clamp(15px,2.6vw,24px)}.face em{font-size:clamp(14px,2.2vw,20px)}
@@ -298,7 +298,7 @@
       </div></div>
       <div class="card" style="--i:3;--tilt:2deg"><div class="flip">
         <div class="face back">1win</div>
-        <div class="face front"><span class="idx">Y<small>♣</small></span><span class="idx b">Y<small>♣</small></span><img src="photos/yusef.jpg" alt="Yusef Reown"><b>Yusef Reown</b><em>Optional creator</em></div>
+        <div class="face front"><span class="idx">K<small>♣</small></span><span class="idx b">K<small>♣</small></span><img src="photos/keoni.jpg" alt="Keoni Anderson"><b>Keoni Anderson</b><em>Optional creator</em></div>
       </div></div>
       <div class="card" style="--i:4;--tilt:-1.5deg"><div class="flip">
         <div class="face back">1win</div>
@@ -318,7 +318,10 @@
       </div></div>
       <div class="card" style="--i:8;--tilt:-1.5deg"><div class="flip">
         <div class="face back">1win</div>
-        <div class="face front"><span class="idx">C<small>♠</small></span><span class="idx b">C<small>♠</small></span><img src="photos/carol.jpg" alt="Carol Chafauzer"><b>Carol Chafauzer</b><em>Optional creator</em></div>
+        <div class="face front"><span class="idx">C<small>♠</small></span><span class="idx b">C<small>♠</small></span><img src="photos/cora.jpg" alt="Cora Schwan"><b>Cora Schwan</b><em>Optional creator</em></div>
+      <div class="card" style="--i:9;--tilt:1deg"><div class="flip">
+        <div class="face back">1win</div>
+        <div class="face front"><span class="idx red">R<small>♥</small></span><span class="idx b red">R<small>♥</small></span><img src="photos/rob.jpg" alt="Rob Stamm"><b>Rob Stamm</b><em>Optional creator</em></div>
       </div></div>
     </div>
     <p class="fine r d4">Dependent on budget approval and creator availability.</p>
