@@ -118,7 +118,7 @@
 
   /* 05 crew, dealt as cards */
   #crew{background:radial-gradient(80% 60% at 50% 100%,#123a8f 0%,var(--felt) 40%,var(--ink) 100%)}
-  .hand{display:grid;grid-template-columns:repeat(5,1fr);max-width:1100px;margin-left:auto;margin-right:auto;gap:12px;margin-top:56px;perspective:1400px}
+  .hand{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));max-width:1100px;margin-left:auto;margin-right:auto;gap:12px;margin-top:56px;perspective:1400px}
   .card{aspect-ratio:5/7;opacity:0;transform:translate(70vw,-60vh) rotate(38deg);transition:transform 1s cubic-bezier(.2,.85,.25,1),opacity .25s;transition-delay:calc(var(--i)*.13s)}
   .in .card{opacity:1;transform:rotate(var(--tilt,0deg))}
   .flip{position:relative;width:100%;height:100%;transform-style:preserve-3d;transform:rotateY(180deg);transition:transform .9s cubic-bezier(.3,.8,.3,1);transition-delay:calc(var(--i)*.13s + .85s)}
@@ -147,7 +147,7 @@
 
   /* 07 what 1win gets */
   #last{background:radial-gradient(80% 60% at 50% 0%,#123a8f 0%,var(--felt) 42%,var(--ink) 100%)}
-  .gets{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;text-align:left;margin-top:52px}
+  .gets{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;text-align:left;margin-top:52px}
   .gets div{padding:22px 20px;border-radius:18px;background:#071530;border:1px solid rgba(232,197,122,.35)}
   .gets b{display:block;font-family:"Anton",Impact,sans-serif;font-weight:400;font-size:clamp(44px,4.6vw,78px);line-height:.95;color:var(--gold)}
   .gets span{display:block;margin-top:12px;font-size:clamp(15px,1.15vw,17px);line-height:1.35;color:rgba(255,255,255,.9)}
@@ -181,7 +181,7 @@
   }
   @media (max-width:1000px){
     #table .cols,#brand .cols{grid-template-columns:1fr;gap:34px}
-    .hand{grid-template-columns:repeat(5,1fr);gap:10px}
+    .hand{grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
     .gets{grid-template-columns:repeat(2,1fr)}
     .gets div:last-child{grid-column:1/-1}
     .face b{font-size:clamp(15px,2.6vw,24px)}.face em{font-size:clamp(14px,2.2vw,20px)}
@@ -201,7 +201,7 @@
     .spot.l span{right:20px}
     #count .cap{bottom:54px}
     .door img{object-position:60% 50%}
-    .hand{grid-template-columns:repeat(2,1fr);gap:12px;margin-top:38px}
+    .hand{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:38px}
     .hand .card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 6px)}
     .face b{font-size:19px}.face em{font-size:16px}.idx{font-size:22px}.mono{font-size:28px}
     .gets{gap:10px;margin-top:34px}
